@@ -1,2 +1,6 @@
 __pycache__/
 .DS_Store
+
+# Claude Code: personal, machine-local instructions and settings, never committed
+CLAUDE.local.md
+.claude/settings.local.json
