@@ -9,7 +9,7 @@ Wzorzec: `scripts/prosty_model_ifc.py` w folderze tego skilla — działający k
 
 ## Budowa modelu
 
-1. Sprawdź, czy są przerysowane rzuty wszystkich kondygnacji (`tools/*.py`) i rzędne z przekroju (sekcja „Układ i jednostki” w `CLAUDE.md`). Brakuje rzędnych → zapytaj albo odczytaj z przekroju (skill `skan-do-dxf`, krok „najpierw odczyt”).
+1. Sprawdź, czy są przerysowane rzuty wszystkich kondygnacji (`tools/*.py`) i rzędne z przekroju (sekcja „Układ i jednostki” w `AGENTS.md`). Brakuje rzędnych → zapytaj albo odczytaj z przekroju (skill `skan-do-dxf`, krok „najpierw odczyt”).
 2. Napisz `tools/model_ifc.py`, który **importuje dane arkuszy** (słowniki z `tools/<arkusz>.py`), a nie kopiuje liczb. Zamiana: cm → m, Y = −y.
    - kondygnacje: nazwa, rzędna, wysokość,
    - ściany z prostokątów `sciany` (IfcWall, grubość = krótszy bok),
