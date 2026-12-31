@@ -6,7 +6,7 @@ argument-hint: "[opcjonalna notatka do handoffa]"
 Zrób handoff tej sesji przed `/clear`. Cel: nowa sesja ma ruszyć z samych plików, bez zadawania pytań.
 
 ## 0. Rozpoznanie projektu
-- Jeśli projekt ma własny skill domykania sesji (np. `koniec-sesji`, coś z „handoff”/„session” w nazwie) albo CLAUDE.md opisuje rytuał końca sesji — **wywołaj go / postępuj według niego**; on ma pierwszeństwo przed krokami poniżej w kwestii ścieżek i formatu.
+- Jeśli projekt ma własny skill domykania sesji (np. `koniec-sesji`, coś z „handoff”/„session” w nazwie) albo AGENTS.md (w starszych projektach CLAUDE.md) opisuje rytuał końca sesji — **wywołaj go / postępuj według niego**; on ma pierwszeństwo przed krokami poniżej w kwestii ścieżek i formatu.
 - Ustal, gdzie projekt trzyma stan: `git ls-files | grep -iE 'handoff|progress|todo|lessons|STATE'` oraz katalogi `.planning/`, `tasks/`. Używaj istniejących plików, nie twórz równoległych.
 - Brak czegokolwiek → utwórz `handoff.md` i `progress.md` w katalogu głównym repo.
 

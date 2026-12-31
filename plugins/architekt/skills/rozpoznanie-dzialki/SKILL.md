@@ -43,7 +43,7 @@ Zdjęcia i dokumentacja przyszły w kroku 1; sprawdź je według listy i dopytaj
 
 ## 5. Karta działki
 
-`otoczenie/karta_dzialki.md`: tabela `dana | wartość | źródło | pewność (pewne / szacowane / brak)`: adres i działki · obrys budynku z ewidencji vs rzut · kierunek północy · teren (spadki, rzędne) · sąsiednie budynki w zasięgu kadrów (odległość, wysokość, wygląd) · drzewa · ustalenia MPZP/WZ · materiały elewacji i dachu dziś · lista zdjęć z opisem. Pod tabelą: czego brakuje (jedno zbiorcze pytanie) i co jest szacowane. Uzupełnij sekcję „Projekt” i „Kierunki świata” w `CLAUDE.md`. `HANDOFF.md` + `PROGRESS.md`.
+`otoczenie/karta_dzialki.md`: tabela `dana | wartość | źródło | pewność (pewne / szacowane / brak)`: adres i działki · obrys budynku z ewidencji vs rzut · kierunek północy · teren (spadki, rzędne) · sąsiednie budynki w zasięgu kadrów (odległość, wysokość, wygląd) · drzewa · ustalenia MPZP/WZ · materiały elewacji i dachu dziś · lista zdjęć z opisem. Pod tabelą: czego brakuje (jedno zbiorcze pytanie) i co jest szacowane. Uzupełnij sekcję „Projekt” i „Kierunki świata” w `AGENTS.md`. `HANDOFF.md` + `PROGRESS.md`.
 
 ## Bramka
 
